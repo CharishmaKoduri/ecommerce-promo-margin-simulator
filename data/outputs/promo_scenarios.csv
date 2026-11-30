@@ -1,0 +1,4 @@
+scenario,revenue,estimated_cost,discount,profit,margin_pct,profit_impact,profit_impact_pct
+Baseline,13221498.11,8551966.81,0.0,4669531.3,35.32,0.0,0.0
+Flat 10% Promotion,11899348.3,8551966.81,1322149.81,3347381.49,28.13,-1322149.81,-28.31
+Smart Guardrail,12007209.82,8551966.81,1214288.29,3455243.01,28.78,-1214288.29,-26.0

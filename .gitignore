@@ -1,0 +1,29 @@
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Raw source datasets
+data/raw/*
+
+# Tableau temporary and backup files
+*.hyper
+*.tde
+*.twb~
+
+# Environment secrets
+.env
+.env.*
+# Local DuckDB database
+analytics.duckdb
